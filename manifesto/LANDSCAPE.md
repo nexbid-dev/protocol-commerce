@@ -122,7 +122,7 @@ Agent ──MCP──▶ AdCP Server ──▶ Auction Engine ──▶ Results
 | First-price sealed-bid | Simpler than second-price. No bid shading. What you bid is what you pay. |
 | Context over identity | Privacy native. Context signals (page topic, intent, affinity) replace user profiles. |
 | Revenue share default | 90/10 (publisher keeps 90%, platform 10%). Configurable per deployment. Transparent. |
-| Public scoring formula | `score = 0.4×bid + 0.4×relevance + 0.2×quality`. Verifiable by any participant. |
+| Verifiable decisions | Public score components (bid, relevance, quality). Every decision is recorded with its inputs and signed. Verifiable by any participant. |
 
 ### Specification
 

@@ -162,15 +162,18 @@ export interface AttributionEvent {
 
 /** Scoring weights configuration */
 export interface ScoringWeights {
-  /** Weight for bid component (default: 0.4) */
+  /** Weight for bid component */
   bid: number;
-  /** Weight for relevance/similarity component (default: 0.4) */
+  /** Weight for relevance/similarity component */
   relevance: number;
-  /** Weight for quality signal component (default: 0.2) */
+  /** Weight for quality signal component */
   quality: number;
 }
 
-/** Default scoring weights */
+/**
+ * Illustrative scoring weights for local experiments. The AdCP specification defines no
+ * default weights; operators choose their own (spec/scoring.md, "Weights").
+ */
 export const DEFAULT_SCORING_WEIGHTS: ScoringWeights = {
   bid: 0.4,
   relevance: 0.4,

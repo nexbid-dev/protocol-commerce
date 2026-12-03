@@ -22,12 +22,14 @@ structure AuctionWeights where
   all_nonneg : 0 ≤ bidWeight ∧ 0 ≤ similarityWeight ∧ 0 ≤ qualityWeight ∧ 0 ≤ contextWeight
   sum_eq_one : bidWeight + similarityWeight + qualityWeight + contextWeight = 1
 
-/-- Default weights: 0.3 / 0.3 / 0.2 / 0.2 (matches TypeScript DEFAULT_*_WEIGHT) -/
-def defaultWeights : AuctionWeights where
-  bidWeight := 3 / 10
-  similarityWeight := 3 / 10
-  qualityWeight := 2 / 10
-  contextWeight := 2 / 10
+/-- Illustrative weights for the worked examples in `Score.lean`. They are not the weights of
+    any production deployment: every theorem in this library is stated for all `AuctionWeights`,
+    so it holds whatever weights an operator chooses. -/
+def exampleWeights : AuctionWeights where
+  bidWeight := 1 / 4
+  similarityWeight := 1 / 4
+  qualityWeight := 1 / 4
+  contextWeight := 1 / 4
   all_nonneg := ⟨by native_decide, by native_decide, by native_decide, by native_decide⟩
   sum_eq_one := by native_decide
 

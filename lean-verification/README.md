@@ -96,7 +96,7 @@ lean-verification/
 ├── lean-toolchain             # Lean 4 Version (stable)
 ├── NexbidVerify.lean          # Root-Import
 └── NexbidVerify/
-    ├── Types.lean             # UnitInterval, AuctionWeights, defaultWeights
+    ├── Types.lean             # UnitInterval, AuctionWeights, exampleWeights
     ├── Score.lean             # T1: computeAuctionScore bounded [0,1]
     ├── Normalize.lean         # T2: normalizeBid bounded [0,1]
     ├── Auction.lean           # T3-T6: Eligibility, Winner-Selection
@@ -151,8 +151,8 @@ Stdlib-Identitäten ohne Mathlib-Dependency.
 ## Design-Entscheidungen
 
 ### Rationale Zahlen statt Floats
-Lean's `Rat` (exakte Brüche) statt IEEE 754 Floats. `0.3` ist in Floats nicht
-exakt darstellbar, aber `3/10` in `Rat` schon. Beweise über exakte Arithmetik
+Lean's `Rat` (exakte Brüche) statt IEEE 754 Floats. `0.1` ist in Floats nicht
+exakt darstellbar, aber `1/10` in `Rat` schon. Beweise über exakte Arithmetik
 sind stärker als Beweise über Gleitkomma-Approximationen.
 
 ### Int für Budget (Cents)
