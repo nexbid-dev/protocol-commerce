@@ -100,7 +100,7 @@ example : computeAuctionScore
     ⟨1, by native_decide, by native_decide⟩
     ⟨1, by native_decide, by native_decide⟩
     ⟨1, by native_decide, by native_decide⟩
-    defaultWeights = 1 := by native_decide
+    exampleWeights = 1 := by native_decide
 
 /-- With all inputs = 0, score = 0 -/
 example : computeAuctionScore
@@ -108,6 +108,6 @@ example : computeAuctionScore
     ⟨0, by native_decide, by native_decide⟩
     ⟨0, by native_decide, by native_decide⟩
     ⟨0, by native_decide, by native_decide⟩
-    defaultWeights = 0 := by native_decide
+    exampleWeights = 0 := by native_decide
 
 end Nexbid

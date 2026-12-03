@@ -40,7 +40,7 @@ The ranking algorithm is public and verifiable. Commerce participants can calcul
 score = (weight_bid × normalized_bid) + (weight_relevance × similarity) + (weight_quality × quality_signal)
 ```
 
-Default weights: `bid = 0.4`, `relevance = 0.4`, `quality = 0.2`. Weights are configurable per deployment but must be disclosed.
+The components are public; the weights are chosen per deployment. Instead of disclosing the weights, every decision is stored with its inputs, its component values and the rule version, and signed, so a participant can verify that the winner had the highest score among eligible candidates and that the record has not been changed.
 
 **Test:** Given the same inputs, do two independent implementations produce the same ranking?
 

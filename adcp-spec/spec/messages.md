@@ -55,7 +55,7 @@ The primary discovery tool. Agents send a natural-language query with optional f
 
 For organic (non-sponsored) results: `score = semantic_similarity(query, product)` (0.0 to 1.0).
 
-For sponsored results: `score = 0.4 × normalized_bid + 0.4 × similarity + 0.2 × quality_signal`. See [Scoring](scoring.md).
+For sponsored results: a weighted composite of normalized bid, similarity and quality signal, with weights chosen by the operator. Every decision is recorded and signed. See [Scoring](scoring.md).
 
 **Sponsored Indicator:**
 

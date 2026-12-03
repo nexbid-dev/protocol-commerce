@@ -62,7 +62,7 @@ const product = productResultSchema.parse(serverResponse);
 
 ## Scoring
 
-Reference implementation of the public scoring formula:
+Reference implementation of the weighted composite score. The weights are chosen by the operator; `DEFAULT_SCORING_WEIGHTS` are illustrative values for local experiments, not normative defaults of the specification:
 
 ```typescript
 import { calculateScore, normalizeBid, DEFAULT_SCORING_WEIGHTS } from '@protocol-commerce/adcp-sdk';

@@ -50,7 +50,7 @@ Read the full [Technical Manifesto →](manifesto/README.md)
 1. **Open by Default** — MIT-licensed, auditable, forkable
 2. **Publisher Parity** — Publishers are first-class protocol participants
 3. **Privacy Native** — Context signals, not user profiles
-4. **Transparent Scoring** — Public formula: `score = 0.4×bid + 0.4×relevance + 0.2×quality`
+4. **Verifiable Scoring** — Public score components; every auction decision is recorded with its inputs and signed, so any participant can verify it
 
 [All 7 principles →](manifesto/PRINCIPLES.md)
 

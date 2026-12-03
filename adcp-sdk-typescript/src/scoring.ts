@@ -20,7 +20,7 @@ import { DEFAULT_SCORING_WEIGHTS } from './types.js';
  * @param normalizedBid - Bid normalized to 0-1 range (bid / max_bid_in_auction)
  * @param similarity - Semantic similarity between query and product (0-1)
  * @param quality - Campaign quality signal (0-1)
- * @param weights - Scoring weights (defaults to 0.4 / 0.4 / 0.2)
+ * @param weights - Scoring weights (defaults to the illustrative DEFAULT_SCORING_WEIGHTS)
  * @returns Composite score (0-1)
  *
  * @example
